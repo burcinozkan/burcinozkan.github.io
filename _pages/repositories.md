@@ -1,47 +1,68 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+title: Repositories
+description: Selected open-source repositories from my GitHub profile.
 nav: true
-nav_order: 4
+nav_order: 3
 ---
 
-{% if site.data.repositories.github_users %}
+## GitHub Profile
 
-## GitHub users
+[github.com/burcinozkan](https://github.com/burcinozkan){:target="_blank"}
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
+## Selected Repositories
+
+<div class="row row-cols-1 row-cols-md-2 g-4">
+
+<div class="col">
+<div class="card h-100">
+<div class="card-body">
+<h3 class="card-title"><a href="https://github.com/burcinozkan/n11-TalentHubBootcamp" target="_blank" rel="noopener noreferrer">n11-TalentHubBootcamp</a></h3>
+<p class="card-text">Full-stack e-commerce platform with Spring Boot microservices, API Gateway, Keycloak, Elasticsearch, and CI/CD.</p>
+<p class="card-text"><span class="badge badge-secondary">Java</span></p>
+</div>
+</div>
 </div>
 
----
-
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
-
-  <h4>{{ user }}</h4>
-  {% endif %}
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
-  </div>
-
----
-
-{% endfor %}
-{% endif %}
-{% endif %}
-
-{% if site.data.repositories.github_repos %}
-
-## GitHub Repositories
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
+<div class="col">
+<div class="card h-100">
+<div class="card-body">
+<h3 class="card-title"><a href="https://github.com/burcinozkan/fraud-detection-system" target="_blank" rel="noopener noreferrer">fraud-detection-system</a></h3>
+<p class="card-text">Real-time fraud detection system using Kafka, Spring Boot, and PostgreSQL with a rule-based engine.</p>
+<p class="card-text"><span class="badge badge-secondary">Java</span></p>
 </div>
-{% endif %}
+</div>
+</div>
+
+<div class="col">
+<div class="card h-100">
+<div class="card-body">
+<h3 class="card-title"><a href="https://github.com/burcinozkan/distributed-rate-limiter" target="_blank" rel="noopener noreferrer">distributed-rate-limiter</a></h3>
+<p class="card-text">Redis-based reactive rate limiter built with Spring WebFlux to protect APIs at scale.</p>
+<p class="card-text"><span class="badge badge-secondary">Java</span></p>
+</div>
+</div>
+</div>
+
+<div class="col">
+<div class="card h-100">
+<div class="card-body">
+<h3 class="card-title"><a href="https://github.com/burcinozkan/subs-backend" target="_blank" rel="noopener noreferrer">subs-backend</a></h3>
+<p class="card-text">Wallet management and money transfer API built with Spring Boot and PostgreSQL.</p>
+<p class="card-text"><span class="badge badge-secondary">Java</span></p>
+</div>
+</div>
+</div>
+
+<div class="col">
+<div class="card h-100">
+<div class="card-body">
+<h3 class="card-title"><a href="https://github.com/burcinozkan/AgriMatch" target="_blank" rel="noopener noreferrer">AgriMatch</a></h3>
+<p class="card-text">Mobile marketplace connecting farmers directly with buyers.</p>
+<p class="card-text"><span class="badge badge-secondary">TypeScript</span></p>
+</div>
+</div>
+</div>
+
+</div>

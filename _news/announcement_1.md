@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-05-01 10:00:00+0300
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+Selected for the **EPAM Campus Java Web Development** training program.

@@ -1,189 +1,160 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Havva Burçin Özkan
+  label: Junior Software Engineer
+  email: havvaburcinozkan@gmail.com
+  location: Istanbul, TR
+  address:
+    city: Istanbul
+    countryCode: TR
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Java Software Engineer with hands-on experience building scalable backend systems, microservices, REST APIs, and event-driven applications using Spring Boot, Kafka, Redis, and PostgreSQL. Interested in AI-assisted software development and modern engineering tools.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: burcinozkan
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: burcinozkan
 
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
-
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: EPAM Systems
+        position: Java Web Development Trainee
+        location: Remote
+        start_date: 2026-05
+        summary: Selected for EPAM Campus Java Web Development training program.
         highlights:
-          - Relativity
-          - Description 2.
+          - Receiving hands-on training in Java, Spring ecosystem, REST APIs, and backend development practices.
+          - Working on practical assignments under mentor guidance.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Patika.dev
+        position: n11 TalentHub Backend Bootcamp Trainee
+        location: Remote
+        start_date: 2026-04
+        end_date: 2026-05
         highlights:
-          - Description 1.
-          - Description 2.
+          - Developed backend projects using Java, Spring Boot, Redis, Docker, and PostgreSQL.
+          - Built scalable REST APIs and reactive services with Spring WebFlux and Spring Security.
+          - Worked on distributed system concepts including API Gateway, rate limiting, JWT authentication, and microservice architecture.
+          - Gained hands-on experience with Docker, CI/CD pipelines, Redis, and Elasticsearch.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: VBT Software
+        position: Software Development Intern
+        location: Remote
+        start_date: 2024-06
+        end_date: 2024-09
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Developed RESTful backend services using Java and Spring Boot.
+          - Designed and tested API endpoints for internal business applications.
+          - Wrote SQL queries and performed database operations on PostgreSQL.
+          - Participated in debugging and performance improvement processes.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: Ziraat Technology
+        position: Android Development Intern
+        location: Ankara, TR
+        start_date: 2023-07
+        end_date: 2023-09
+        highlights:
+          - Developed Android application components using Java.
+          - Integrated backend APIs into mobile application flows.
+          - Worked on debugging and improving application performance.
+          - Collaborated with backend teams to ensure data consistency and API reliability.
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+    Education:
+      - institution: Muğla Sıtkı Koçman University
+        location: Muğla, TR
+        area: Computer Engineering
+        studyType: "Bachelor's Degree"
+        start_date: 2020-09
+        end_date: 2025-07
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: E-Commerce Microservices Platform
+        summary: Full-stack e-commerce platform using microservices architecture with Spring Boot and React.
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Implemented API Gateway with JWT-based authentication and request routing.
+          - Integrated Keycloak for OAuth2-based authentication and role-based authorization.
+          - Built asynchronous-ready order flow and service-to-service communication using Feign clients.
+          - Integrated Elasticsearch for full-text product search and filtering.
+          - Implemented payment processing using Iyzico sandbox API.
+          - Developed AI-powered chatbot service using OpenAI API for user assistance.
+          - Containerized all services using Docker and automated CI/CD pipeline using GitHub Actions.
+          - Used Jib for Docker image creation without Dockerfile and pushed images to Docker Hub.
+        start_date: 2026-04
+        end_date: 2026-05
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Real-Time Fraud Detection System
+        summary: Event-driven system for detecting suspicious financial transactions in real time.
+        highlights:
+          - Designed a scalable microservices architecture using Apache Kafka for asynchronous event-driven communication.
+          - Implemented a rule-based engine to detect and block suspicious financial transactions (e.g., limit violations, frequency checks) in real-time.
+          - Containerized the entire system using Docker and utilized PostgreSQL for persistent data management.
+          - Integrated JUnit 5 to ensure system reliability through comprehensive unit testing.
+        start_date: 2026-03
+        end_date: 2026-05
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Distributed Rate Limiter
+        summary: Reactive, Redis-based rate-limiting system to protect APIs against abuse and excessive traffic.
+        highlights:
+          - Developed a distributed, reactive rate-limiting system to protect APIs against abuse, brute-force attacks, and excessive traffic.
+          - Implemented a Redis-based Fixed Window algorithm using atomic INCR and EXPIRE operations to enforce request quotas consistently across horizontally scaled application instances.
+          - Integrated rate limiting into a non-blocking Spring WebFlux filter chain using reactive programming principles (Mono / WebFilter) for high concurrency and low latency.
+          - Added support for trusted proxy handling (X-Forwarded-For), configurable request quotas, response rate-limit headers, and Docker-based infrastructure setup.
+        start_date: 2026-02
+        end_date: 2026-03
+
+    Skills:
+      - name: Languages & Frameworks
+        level: ""
+        icon: fa-solid fa-code
+        keywords: "Java 17, Spring Boot, Spring WebFlux, Spring Cloud Gateway, JPA/Hibernate"
+
+      - name: Data & Search
+        level: ""
+        icon: fa-solid fa-database
+        keywords: "PostgreSQL, MySQL, Redis, Elasticsearch, Flyway"
+
+      - name: Microservices & Architecture
+        level: ""
+        icon: fa-solid fa-sitemap
+        keywords: "REST APIs, API Gateway, Service-to-Service Communication, JWT Authentication, OAuth2 (Keycloak)"
+
+      - name: DevOps & Tools
+        level: ""
+        icon: fa-solid fa-gears
+        keywords: "Docker, Git, GitHub Actions (CI/CD), Jib"
+
+      - name: Testing & Quality
+        level: ""
+        icon: fa-solid fa-vial
+        keywords: "JUnit 5, Mockito, MockMvc"
+
+    Certificates:
+      - name: Spring Boot Unit Testing with JUnit, Mockito and MockMvc
+        date: ""
+        issuer: ""
+        icon: fa-solid fa-certificate
+
+      - name: Java Developer Professional Certificate
+        date: ""
+        issuer: IBM
+        icon: fa-solid fa-certificate
+
+      - name: Spring Framework for Java Development
+        date: ""
+        issuer: SKILLUP
+        icon: fa-solid fa-certificate
+
+      - name: n11 TalentHub Backend Bootcamp
+        date: 2026-05
+        issuer: Patika.dev
+        icon: fa-solid fa-certificate
+
+    Volunteer:
+      - company: Çağdaş Yaşamı Destekleme Derneği (CYDD) – Muğla
+        position: Volunteer
+        location: Muğla, TR
+        summary: Community involvement in education and technology awareness initiatives.
+        highlights:
+          - Conducted practical analysis of OWASP Top 10 web application vulnerabilities.
+          - Organized cybersecurity awareness workshops for students.
+          - Developed predictive machine learning models as part of community projects.
